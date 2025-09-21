@@ -1,0 +1,20 @@
+[
+{
+  "directory": "C:/Users/howlo/C++ Projects/Value at risk calculator/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -DPy_NO_LINK_LIB -Dhello_EXPORTS -isystem C:/msys64/mingw64/include/python3.12 -std=gnu++17 -o CMakeFiles\\hello.dir\\hello.cpp.obj -c \"C:\\Users\\howlo\\C++ Projects\\Value at risk calculator\\hello.cpp\"",
+  "file": "C:/Users/howlo/C++ Projects/Value at risk calculator/hello.cpp",
+  "output": "C:/Users/howlo/C++ Projects/Value at risk calculator/build/CMakeFiles/hello.dir/hello.cpp.obj"
+},
+{
+  "directory": "C:/Users/howlo/C++ Projects/Value at risk calculator/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -DPy_NO_LINK_LIB -Dmyengine_EXPORTS -isystem C:/msys64/mingw64/include/python3.12 -std=gnu++17 -fvisibility=hidden -o CMakeFiles\\myengine.dir\\engine.cpp.obj -c \"C:\\Users\\howlo\\C++ Projects\\Value at risk calculator\\engine.cpp\"",
+  "file": "C:/Users/howlo/C++ Projects/Value at risk calculator/engine.cpp",
+  "output": "C:/Users/howlo/C++ Projects/Value at risk calculator/build/CMakeFiles/myengine.dir/engine.cpp.obj"
+},
+{
+  "directory": "C:/Users/howlo/C++ Projects/Value at risk calculator/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -DPy_NO_LINK_LIB -Dmyengine_EXPORTS -isystem C:/msys64/mingw64/include/python3.12 -std=gnu++17 -fvisibility=hidden -o CMakeFiles\\myengine.dir\\engine_bindings.cpp.obj -c \"C:\\Users\\howlo\\C++ Projects\\Value at risk calculator\\engine_bindings.cpp\"",
+  "file": "C:/Users/howlo/C++ Projects/Value at risk calculator/engine_bindings.cpp",
+  "output": "C:/Users/howlo/C++ Projects/Value at risk calculator/build/CMakeFiles/myengine.dir/engine_bindings.cpp.obj"
+}
+]
